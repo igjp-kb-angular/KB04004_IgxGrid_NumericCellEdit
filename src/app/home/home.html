@@ -1,0 +1,6 @@
+<igx-grid primaryKey="ID" [data]="data()" style="--ig-size: var(--ig-size-small)" (cellEdit)="editDone($event)">
+  <igx-column field="ID" width="100px"></igx-column>
+  <igx-column field="ContactName" width="150px"></igx-column>
+  <igx-column field="Score" width="100px" [editable]="true" dataType="number"></igx-column>
+  <igx-column field="CompanyName" width="150px" header="CompanyName"></igx-column>
+</igx-grid>
